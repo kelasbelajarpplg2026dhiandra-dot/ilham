@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untuk Muhammad Nazril Ilham 💙</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(
+        to bottom,
+        #06152e 0%,
+        #0b4165 50%,
+        #75d5ff 100%
+    );
+    color: white;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* TULIP JATUH */
+.tulip {
+    position: fixed;
+    top: -50px;
+    font-size: 28px;
+    animation: jatuh 12s linear infinite;
+    opacity: 0.7;
+    color: #9ee3ff;
+    text-shadow: 0 0 12px #75d5ff;
+    z-index: 0;
+}
+
+@keyframes jatuh {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* HALAMAN */
+.page {
+    display: none;
+    max-width: 600px;
+    width: 100%;
+    padding: 50px 30px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+
+    border-radius: 25px;
+
+    border: 1px solid rgba(158,227,255,0.3);
+
+    box-shadow:
+        0 0 40px rgba(117,213,255,0.3);
+
+    animation: muncul 1s ease;
+
+    position: relative;
+    z-index: 10;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* JUDUL */
+h1 {
+    color: #9ee3ff;
+    font-size: 32px;
+
+    text-shadow:
+        0 0 15px rgba(117,213,255,0.7);
+
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.9;
+    font-size: 17px;
+    color: #d5efff;
+    margin: 15px 0;
+}
+
+/* FOTO */
+.foto {
+    width: 240px;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 25px;
+
+    margin: 25px auto;
+
+    display: block;
+
+    box-shadow:
+        0 0 30px rgba(130,220,255,0.6);
+
+    border:
+        3px solid rgba(158,227,255,0.4);
+
+    transition: 0.4s;
+}
+
+.foto:hover {
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 40px rgba(158,227,255,0.8);
+}
+
+/* PESAN */
+.pesan {
+    text-align: left;
+
+    margin: 25px 0;
+
+    padding: 20px;
+
+    background:
+        rgba(0,0,0,0.15);
+
+    border-radius: 20px;
+
+    border-left:
+        4px solid #9ee3ff;
+}
+
+.pesan p {
+    margin: 0;
+}
+
+/* TOMBOL */
+.btn {
+    padding: 15px 40px;
+
+    border:
+        2px solid #9ee3ff;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            to right,
+            #0b4165,
+            #75d5ff
+        );
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 25px;
+
+    transition: all 0.4s ease;
+
+    box-shadow:
+        0 4px 20px
+        rgba(117,213,255,0.4);
+}
+
+.btn:hover {
+    background:
+        linear-gradient(
+            to right,
+            #75d5ff,
+            #9ee3ff
+        );
+
+    color: #06152e;
+
+    transform:
+        translateY(-3px)
+        scale(1.05);
+}
+
+/* NOMOR HALAMAN */
+.nomor {
+    margin-top: 25px;
+
+    color: #bcecff;
+
+    font-size: 13px;
+
+    opacity: 0.7;
+}
+
+/* HALAMAN TERAKHIR */
+.heart {
+    font-size: 60px;
+
+    margin: 20px;
+
+    animation:
+        denyut 1.5s infinite;
+}
+
+@keyframes denyut {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* HP */
+@media (max-width: 500px) {
+
+    .page {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .foto {
+        width: 200px;
+        height: 260px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<!-- TULIP -->
+<div class="tulip" style="left:5%; animation-delay:0s;">🌷</div>
+<div class="tulip" style="left:20%; animation-delay:3s;">🌷</div>
+<div class="tulip" style="left:40%; animation-delay:6s;">🌷</div>
+<div class="tulip" style="left:60%; animation-delay:2s;">🌷</div>
+<div class="tulip" style="left:80%; animation-delay:5s;">🌷</div>
+<div class="tulip" style="left:92%; animation-delay:8s;">🌷</div>
+
+
+<!-- HALAMAN 1 -->
+<section class="page active" id="page1">
+
+    <h1>
+        Untuk Muhammad Nazril Ilham 💙
+    </h1>
+
+    <p>
+        Haiii Ilham...
+    </p>
+
+    <p>
+        Ada sesuatu kecil yang ingin aku sampaikan.
+        <br>
+        Mungkin lebih mudah kalau aku
+        menyampaikannya lewat halaman kecil ini.
+    </p>
+
+    <button class="btn" onclick="nextPage(2)">
+        Buka pesannya 💙
+    </button>
+
+    <div class="nomor">
+        1 / 4
+    </div>
+
+</section>
+
+
+<!-- HALAMAN 2 -->
+<section class="page" id="page2">
+
+    <h1>
+        Foto yang Pernah Berarti 📷
+    </h1>
+
+    <!--
+    GANTI "foto.jpg"
+    DENGAN NAMA FOTO KAMU
+    -->
+
+    <img
+        src="Screenshot_20260828-233514_Gallery.jpg"
+        class="foto"
+        alt="Foto kenangan"
+    >
+
+    <p>
+        Ada beberapa hal yang mungkin sederhana
+        bagi orang lain, tapi pernah menjadi
+        sesuatu yang berarti buat aku.
+    </p>
+
+    <p>
+        Termasuk foto ini. 💙
+    </p>
+
+    <button class="btn" onclick="nextPage(3)">
+        Lanjut ➜
+    </button>
+
+    <div class="nomor">
+        2 / 4
+    </div>
+
+</section>
+
+
+<!-- HALAMAN 3 -->
+<section class="page" id="page3">
+
+    <h1>
+        Satu Hal yang Ingin Aku Sampaikan 💌
+    </h1>
+
+    <div class="pesan">
+
+        <p>
+            💙 Terima kasih karena pernah hadir
+            dan menjadi bagian dari cerita hidupku.
+            Apa pun yang terjadi setelah ini,
+            aku tetap menghargai semua kenangan
+            yang pernah kita punya.
+        </p>
+
+    </div>
+
+    <button class="btn" onclick="nextPage(4)">
+        Ada satu lagi...
+    </button>
+
+    <div class="nomor">
+        3 / 4
+    </div>
+
+</section>
+
+
+<!-- HALAMAN 4 -->
+<section class="page" id="page4">
+
+    <div class="heart">
+        💙
+    </div>
+
+    <h1>
+        Terima Kasih
+    </h1>
+
+    <p>
+        Tidak semua orang yang datang
+        harus tinggal selamanya.
+    </p>
+
+    <p>
+        Kadang seseorang cukup hadir,
+        memberikan kenangan,
+        lalu menjadi bagian dari cerita
+        yang akan selalu kita ingat.
+    </p>
+
+    <p>
+        Semoga kamu selalu menemukan
+        banyak hal baik dalam hidupmu.
+    </p>
+
+    <p>
+        Dan semoga ketika kamu melihat
+        halaman kecil ini,
+        kamu bisa tersenyum sebentar.
+    </p>
+
+    <p>
+        — Dari seseorang yang pernah
+        menyimpan cerita tentangmu. 💙
+    </p>
+
+    <button class="btn" onclick="nextPage(1)">
+        ↩ Baca Lagi
+    </button>
+
+    <div class="nomor">
+        4 / 4
+    </div>
+
+</section>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+function nextPage(nomor) {
+
+    // Ambil semua halaman
+    let semuaPage =
+        document.querySelectorAll(".page");
+
+    // Sembunyikan semua halaman
+    semuaPage.forEach(function(page) {
+        page.classList.remove("active");
+    });
+
+    // Tampilkan halaman yang dipilih
+    document
+        .getElementById("page" + nomor)
+        .classList.add("active");
+
+    // Kembali ke bagian atas
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
